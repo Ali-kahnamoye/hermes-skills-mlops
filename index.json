@@ -1,0 +1,318 @@
+{
+  "generated": "2026-12-20",
+  "repo": "Ali-kahnamoye/hermes-skills-mlops",
+  "skill_count": 12,
+  "total_files": 75,
+  "total_bytes": 1115948,
+  "categories": {
+    "mlops": 12
+  },
+  "skills": [
+    {
+      "name": "clip",
+      "description": "OpenAI's model connecting vision and language. Enables zero-shot image classification, image-text matching, and cross-modal retrieval. Trained on 400M image-text pairs. Use for image search, content moderation, or vision-language tasks without fine-tuning. Best for general-purpose image understanding.",
+      "category": "mlops",
+      "path": "skills/mlops/clip",
+      "skill_md": "skills/mlops/clip/SKILL.md",
+      "version": "1.0.0",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "Multimodal",
+        "CLIP",
+        "Vision-Language",
+        "Zero-Shot",
+        "Image Classification",
+        "OpenAI",
+        "Image Search",
+        "Cross-Modal Retrieval",
+        "Content Moderation"
+      ],
+      "files": 2,
+      "bytes": 12244,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "evaluating-llms-harness",
+      "description": "lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.).",
+      "category": "mlops",
+      "path": "skills/mlops/evaluation/evaluating-llms-harness",
+      "skill_md": "skills/mlops/evaluation/evaluating-llms-harness/SKILL.md",
+      "version": "1.0.1",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "Evaluation",
+        "LM Evaluation Harness",
+        "Benchmarking",
+        "MMLU",
+        "HumanEval",
+        "GSM8K",
+        "EleutherAI",
+        "Model Quality",
+        "Academic Benchmarks",
+        "Industry Standard"
+      ],
+      "files": 5,
+      "bytes": 58657,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "faiss",
+      "description": "Fast vector similarity search at billion scale.",
+      "category": "mlops",
+      "path": "skills/mlops/faiss",
+      "skill_md": "skills/mlops/faiss/SKILL.md",
+      "version": "1.0.0",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "RAG",
+        "FAISS",
+        "Similarity Search",
+        "Vector Search",
+        "Facebook AI",
+        "GPU Acceleration",
+        "Billion-Scale",
+        "K-NN",
+        "HNSW",
+        "High Performance",
+        "Large Scale"
+      ],
+      "files": 2,
+      "bytes": 10999,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "flash-attention",
+      "description": "Speed up long-sequence transformer training and inference.",
+      "category": "mlops",
+      "path": "skills/mlops/flash-attention",
+      "skill_md": "skills/mlops/flash-attention/SKILL.md",
+      "version": "1.0.1",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "Optimization",
+        "Flash Attention",
+        "Attention Optimization",
+        "Memory Efficiency",
+        "Speed Optimization",
+        "Long Context",
+        "PyTorch",
+        "SDPA",
+        "H100",
+        "FP8",
+        "Transformers"
+      ],
+      "files": 3,
+      "bytes": 25204,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "huggingface-hub",
+      "description": "Expert knowledge for the Hugging Face Hub ecosystem including HTTP/curl API usage, Python/JavaScript SDKs, Spaces apps (Gradio, Docker), model formats (GGUF, PEFT/LoRA), datasets (pandas, Polars, DuckDB), automation (webhooks, Jobs), and security features. Use when working with Hub APIs, huggingface_hub Python code, Spaces apps, inference providers, model/dataset repositories, or Hub automation.",
+      "category": "mlops",
+      "path": "skills/mlops/huggingface-hub",
+      "skill_md": "skills/mlops/huggingface-hub/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 32,
+      "bytes": 253880,
+      "dirs": [
+        "examples",
+        "patterns",
+        "references"
+      ]
+    },
+    {
+      "name": "lambda-labs",
+      "description": "On-demand GPU cloud instances for ML training.",
+      "category": "mlops",
+      "path": "skills/mlops/lambda-labs",
+      "skill_md": "skills/mlops/lambda-labs/SKILL.md",
+      "version": "1.0.0",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "Infrastructure",
+        "GPU Cloud",
+        "Training",
+        "Inference",
+        "Lambda Labs"
+      ],
+      "files": 3,
+      "bytes": 38802,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "llama-cpp",
+      "description": "llama.cpp local GGUF inference + HF Hub model discovery.",
+      "category": "mlops",
+      "path": "skills/mlops/inference/llama-cpp",
+      "skill_md": "skills/mlops/inference/llama-cpp/SKILL.md",
+      "version": "2.1.2",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "llama.cpp",
+        "GGUF",
+        "Quantization",
+        "Hugging Face Hub",
+        "CPU Inference",
+        "Apple Silicon",
+        "Edge Deployment",
+        "AMD GPUs",
+        "Intel GPUs",
+        "NVIDIA",
+        "URL-first"
+      ],
+      "files": 7,
+      "bytes": 44215,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "pytorch-fsdp",
+      "description": "Fully sharded data-parallel training for large models.",
+      "category": "mlops",
+      "path": "skills/mlops/pytorch-fsdp",
+      "skill_md": "skills/mlops/pytorch-fsdp/SKILL.md",
+      "version": "1.0.0",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "Distributed Training",
+        "PyTorch",
+        "FSDP",
+        "Data Parallel",
+        "Sharding",
+        "Mixed Precision",
+        "CPU Offloading",
+        "FSDP2",
+        "Large-Scale Training"
+      ],
+      "files": 4,
+      "bytes": 498208,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "pytorch-lightning",
+      "description": "Clean training loops with built-in distributed support.",
+      "category": "mlops",
+      "path": "skills/mlops/pytorch-lightning",
+      "skill_md": "skills/mlops/pytorch-lightning/SKILL.md",
+      "version": "1.0.0",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "PyTorch Lightning",
+        "Training Framework",
+        "Distributed Training",
+        "DDP",
+        "FSDP",
+        "DeepSpeed",
+        "High-Level API",
+        "Callbacks",
+        "Best Practices",
+        "Scalable"
+      ],
+      "files": 4,
+      "bytes": 44380,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "saelens",
+      "description": "Train sparse autoencoders to interpret model features.",
+      "category": "mlops",
+      "path": "skills/mlops/saelens",
+      "skill_md": "skills/mlops/saelens/SKILL.md",
+      "version": "1.0.1",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "Sparse Autoencoders",
+        "SAE",
+        "Mechanistic Interpretability",
+        "Feature Discovery",
+        "Superposition"
+      ],
+      "files": 4,
+      "bytes": 33439,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "serving-llms-vllm",
+      "description": "vLLM: high-throughput LLM serving, OpenAI API, quantization.",
+      "category": "mlops",
+      "path": "skills/mlops/inference/serving-llms-vllm",
+      "skill_md": "skills/mlops/inference/serving-llms-vllm/SKILL.md",
+      "version": "1.0.1",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "vLLM",
+        "Inference Serving",
+        "PagedAttention",
+        "Continuous Batching",
+        "High Throughput",
+        "Production",
+        "OpenAI API",
+        "Quantization",
+        "Tensor Parallelism"
+      ],
+      "files": 5,
+      "bytes": 36147,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "weights-and-biases",
+      "description": "Track ML experiments with automatic logging, visualize training in real-time, optimize hyperparameters with sweeps, and manage model registry with W&B - collaborative MLOps platform",
+      "category": "mlops",
+      "path": "skills/mlops/weights-and-biases",
+      "skill_md": "skills/mlops/weights-and-biases/SKILL.md",
+      "version": "1.0.0",
+      "author": "Orchestra Research",
+      "license": "MIT",
+      "tags": [
+        "MLOps",
+        "Weights And Biases",
+        "WandB",
+        "Experiment Tracking",
+        "Hyperparameter Tuning",
+        "Model Registry",
+        "Collaboration",
+        "Real-Time Visualization",
+        "PyTorch",
+        "TensorFlow",
+        "HuggingFace"
+      ],
+      "files": 4,
+      "bytes": 59773,
+      "dirs": [
+        "references"
+      ]
+    }
+  ]
+}
